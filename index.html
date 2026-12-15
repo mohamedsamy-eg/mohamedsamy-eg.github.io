@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أ/ محمد سامي — الدراسات الاجتماعية</title>
+<style>
+  :root{
+    --green:#0b3d2e; --green2:#07281e; --gold:#d4af37; --goldl:#f0d67a;
+    --ink:#12241d; --paper:#f7f6f1; --muted:#6b7a72;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Kufi Arabic","Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+       background:var(--paper);color:var(--ink);line-height:1.8}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+  header{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;padding:44px 0 54px;
+         border-bottom:4px solid var(--gold)}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo{width:56px;height:56px;border-radius:50%;border:2px solid var(--gold);
+        display:grid;place-items:center;color:var(--goldl);font-size:24px;font-weight:700}
+  h1{font-size:30px;margin:0}
+  .sub{color:var(--goldl);font-size:17px;margin-top:4px}
+  .lead{font-size:19px;margin:22px 0 26px;color:#e8f0ea;max-width:640px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 26px;border-radius:12px;text-decoration:none;font-weight:700;font-size:17px}
+  .btn-gold{background:var(--gold);color:#22190a}
+  .btn-ghost{border:2px solid var(--gold);color:var(--goldl)}
+  section{padding:44px 0}
+  h2{font-size:24px;margin:0 0 6px}
+  .hint{color:var(--muted);margin:0 0 24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{background:#fff;border:1px solid #e6e4da;border-radius:16px;padding:20px;box-shadow:0 1px 0 #ecebe4}
+  .card h3{margin:0 0 6px;font-size:19px;color:var(--green)}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .tag{display:inline-block;background:#eef4f0;color:var(--green);border-radius:8px;padding:2px 10px;font-size:13px;margin-top:12px}
+  .video{background:var(--green);color:#fff;border-radius:18px;padding:26px;display:flex;gap:18px;
+         align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .video h3{margin:0;font-size:20px;color:#fff}
+  .video p{margin:6px 0 0;color:#cfe0d6}
+  .play{width:64px;height:64px;border-radius:50%;background:var(--gold);display:grid;place-items:center;
+        color:#22190a;font-size:24px;flex:0 0 auto}
+  ol.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+  ol.steps li{counter-increment:s;position:relative;padding:0 54px 22px 0;border-right:2px dashed #d8d5c8;margin-right:18px}
+  ol.steps li:last-child{border-right:0;padding-bottom:0}
+  ol.steps li::before{content:counter(s);position:absolute;right:-19px;top:0;width:36px;height:36px;border-radius:50%;
+        background:var(--green);color:var(--goldl);display:grid;place-items:center;font-weight:700}
+  ol.steps b{display:block;font-size:17px}
+  ol.steps span{color:var(--muted);font-size:15px}
+  .price{background:#fff;border:2px solid var(--gold);border-radius:18px;padding:24px;text-align:center}
+  .price .num{font-size:34px;font-weight:800;color:var(--green)}
+  .price ul{list-style:none;padding:0;margin:14px 0 0;text-align:right;color:var(--muted);font-size:15px}
+  .price li{padding:6px 0;border-top:1px solid #eeece2}
+  footer{background:var(--green2);color:#cfe0d6;padding:26px 0;text-align:center;font-size:14px}
+  .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .vcard{background:#fff;border:1px solid #e6e4da;border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;
+         box-shadow:0 1px 0 #ecebe4;display:block}
+  .vcard img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#0b3d2e}
+  .vmeta{padding:12px 14px 16px}
+  .grade{display:inline-block;background:#eef4f0;color:#0b3d2e;border-radius:8px;padding:2px 10px;font-size:12px}
+  .vcard h4{margin:8px 0 0;font-size:15px;line-height:1.6}
+  .wa{position:fixed;left:18px;bottom:18px;background:#25d366;color:#0b3d2e;border-radius:50px;
+      padding:12px 20px;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">م.س</div>
+      <div>
+        <h1>أ/ محمد سامي</h1>
+        <div class="sub">الدراسات الاجتماعية</div>
+      </div>
+    </div>
+    <p class="lead">شرح مبسّط من الابتدائي للثانوية والأزهر، ومذكرات مراجعة جاهزة للطباعة.</p>
+    <div class="btns">
+      <a class="btn btn-gold" href="https://wa.me/201157083451" target="_blank" rel="noopener">اشترك الآن</a>
+      <a class="btn btn-ghost" href="#free">شوف فيديو مجاني</a>
+    </div>
+  </div>
+</header>
+
+<section class="wrap" id="grades">
+  <h2>الصفوف</h2>
+  <p class="hint">اختار صفك وشوف المحتوى المتاح.</p>
+  <div class="grid">
+    <div class="card"><h3>رابعة ابتدائي</h3><p>الوحدة الأولى والتانية — شرح كامل بالفيديو.</p><span class="tag">متاح الآن</span></div>
+    <div class="card"><h3>خامسة ابتدائي</h3><p>موقع مصر ومناخها ومظاهر السطح.</p><span class="tag">متاح الآن</span></div>
+    <div class="card"><h3>أولى إعدادي</h3><p>قارة أفريقيا — الموقع والكشوف الجغرافية.</p><span class="tag">متاح الآن</span></div>
+    <div class="card"><h3>باقي الصفوف</h3><p>إعدادي وثانوي وأزهر — بينزلوا تدريجيًا.</p><span class="tag">قريبًا</span></div>
+  </div>
+</section>
+
+<section class="wrap" id="free">
+  <div class="video">
+    <div>
+      <h3>أول فيديو مجاني</h3>
+      <p>اتفرج على حصة كاملة من غير ما تدفع، ولو عجبتك اشترك في الباقي.</p>
+      <a class="btn btn-gold" style="margin-top:14px" href="https://www.youtube.com/watch?v=MTR3vbS7zr8" target="_blank" rel="noopener">شوف الحصة</a>
+    </div>
+    <div class="play">▶</div>
+  </div>
+</section>
+
+<section class="wrap" id="videos">
+  <h2>فيديوهات الشرح</h2>
+  <p class="hint">حصة كاملة لكل درس، على قناة اليوتيوب.</p>
+  <div class="vgrid">
+    <a class="vcard" href="https://www.youtube.com/watch?v=MTR3vbS7zr8" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/MTR3vbS7zr8/hqdefault.jpg" alt="">
+      <div class="vmeta"><span class="grade">رابعة ابتدائي</span><h4>٤ ابتدائي — الأماكن والاتجاهات من حولنا</h4></div>
+    </a>
+    <a class="vcard" href="https://www.youtube.com/watch?v=fowHyYU84oA" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/fowHyYU84oA/hqdefault.jpg" alt="">
+      <div class="vmeta"><span class="grade">رابعة ابتدائي</span><h4>٤ ابتدائي — الخريطة في حياتنا</h4></div>
+    </a>
+    <a class="vcard" href="https://www.youtube.com/watch?v=sh3EYD6gqpY" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/sh3EYD6gqpY/hqdefault.jpg" alt="">
+      <div class="vmeta"><span class="grade">رابعة ابتدائي</span><h4>٤ ابتدائي — تطور الخريطة</h4></div>
+    </a>
+    <a class="vcard" href="https://www.youtube.com/watch?v=lE7h5Ve98BU" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/lE7h5Ve98BU/hqdefault.jpg" alt="">
+      <div class="vmeta"><span class="grade">رابعة ابتدائي</span><h4>٤ ابتدائي — مصادر جمع المعلومات</h4></div>
+    </a>
+    <a class="vcard" href="https://www.youtube.com/watch?v=RRFEsEoG76w" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/RRFEsEoG76w/hqdefault.jpg" alt="">
+      <div class="vmeta"><span class="grade">رابعة ابتدائي</span><h4>٤ ابتدائي — كيف تبدو مدينتنا</h4></div>
+    </a>
+    <a class="vcard" href="https://www.youtube.com/watch?v=bGZ-JbRtfeg" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/bGZ-JbRtfeg/hqdefault.jpg" alt="">
+      <div class="vmeta"><span class="grade">خامسة ابتدائي</span><h4>٥ ابتدائي — مظاهر سطح مصر</h4></div>
+    </a>
+    <a class="vcard" href="https://www.youtube.com/watch?v=CfePlMEjqh4" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/CfePlMEjqh4/hqdefault.jpg" alt="">
+      <div class="vmeta"><span class="grade">خامسة ابتدائي</span><h4>٥ ابتدائي — موقع مصر الفلكى</h4></div>
+    </a>
+    <a class="vcard" href="https://www.youtube.com/watch?v=-ERF2XQP3PM" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/-ERF2XQP3PM/hqdefault.jpg" alt="">
+      <div class="vmeta"><span class="grade">خامسة ابتدائي</span><h4>٥ ابتدائي — مناخ مصر</h4></div>
+    </a>
+    <a class="vcard" href="https://www.youtube.com/watch?v=RhCbO0m8dUs" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/RhCbO0m8dUs/hqdefault.jpg" alt="">
+      <div class="vmeta"><span class="grade">أولى إعدادي</span><h4>١ إعدادي — قارة أفريقيا: الموقع والكشوف الجغرافية</h4></div>
+    </a>
+  </div>
+</section>
+
+<section class="wrap" id="subscribe">
+  <h2>الاشتراك</h2>
+  <p class="hint">الاشتراك بيفتحلك باقي الفيديوهات والمذكرات.</p>
+  <div class="grid">
+    <div>
+      <ol class="steps">
+        <li><b>حوّل الاشتراك</b><span>فودافون كاش أو إنستاباي على الرقم اللي هيوصلك.</span></li>
+        <li><b>ارفع الإيصال</b><span>صوّر الإيصال وارفع الصورة مع اسمك ورقمك.</span></li>
+        <li><b>يتفتحلك المحتوى</b><span>بعد المراجعة بيوصلك لينك القناة الخاصة بالفيديوهات والمذكرات.</span></li>
+      </ol>
+    </div>
+    <div class="price">
+      <div>الاشتراك الشهري</div>
+      <div class="num">١٠٠ جنيه</div>
+      <ul>
+        <li>كل فيديوهات الصف</li>
+        <li>المذكرات PDF</li>
+        <li>مراجعات قبل الامتحان</li>
+        <li>للاشتراك: واتساب 01157083451</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>أ/ محمد سامي — الدراسات الاجتماعية</footer>
+<a class="wa" href="https://wa.me/201157083451?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%B0%D9%83%D8%B1%D8%A9" target="_blank" rel="noopener">اشترك واتساب</a>
+</body>
+</html>
